@@ -112,16 +112,11 @@ export default function Operations() {
                 }}
             />
             <Icon
-                name="ellipsis-vertical"
+                name="alarm-outline"
                 size={iconSizeConst.normal}
                 color="white"
                 onPress={() => {
-                    if (musicItem) {
-                        showPanel("MusicItemOptions", {
-                            musicItem: musicItem,
-                            from: ROUTE_PATH.MUSIC_DETAIL,
-                        });
-                    }
+                    showPanel("TimingClose");
                 }}
             />
         </View>
